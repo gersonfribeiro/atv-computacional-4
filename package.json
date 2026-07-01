@@ -1,0 +1,22 @@
+{
+  "name": "atv-computacional-4-trapezio",
+  "version": "1.0.0",
+  "description": "Projeto Computacional ED 4 - Integracao Numerica pela Regra do Trapezio.",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/index.js",
+    "test": "npm run build && node --test dist/tests/CTrapezoidRuleService.test.js"
+  },
+  "keywords": [
+    "integracao-numerica",
+    "regra-do-trapezio",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
